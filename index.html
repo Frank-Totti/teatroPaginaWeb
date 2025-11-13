@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reseña Frankenstein - Ingeniería de Sistemas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Orbitron', sans-serif;
+            background-color: #0f0f0f;
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(90deg, #0f0f0f, #0d0d0d, #0f0f0f);
+            text-align: center;
+            padding: 2rem;
+            border-bottom: 2px solid #00ff99;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            color: #00ff99;
+            text-shadow: 0 0 10px #00ff99, 0 0 20px #00ff99;
+            animation: flicker 2s infinite;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #00ff99;
+            margin-top: 0.5rem;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        section {
+            background-color: #1a1a1a;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            border-left: 5px solid #00ff99;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0, 255, 153, 0.2);
+        }
+
+        section h2 {
+            color: #00ff99;
+            margin-bottom: 1rem;
+        }
+
+        section p {
+            color: #c0ffc0;
+        }
+
+        /* Espacios para imágenes */
+        .image-placeholder {
+            width: 100%;
+            height: 250px;
+            background-color: #0b0b0b;
+            border: 2px dashed #00ff99;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #00ff99;
+            font-size: 1rem;
+            margin: 1rem 0;
+        }
+
+        .code-block {
+            background-color: #0b0b0b;
+            border: 2px dashed #00ff99;
+            padding: 1rem;
+            font-family: 'Courier New', Courier, monospace;
+            overflow-x: auto;
+            margin-top: 1rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            border-top: 2px solid #00ff99;
+            color: #00ff99;
+            font-size: 0.9rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.7rem 1.5rem;
+            color: #0f0f0f;
+            background-color: #00ff99;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 1rem;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .btn:hover {
+            background-color: #00cc77;
+            transform: scale(1.05);
+        }
+
+        @keyframes flicker {
+            0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% { opacity: 1; }
+            20%, 22%, 24%, 55% { opacity: 0.4; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Frankenstein desde Ingeniería de Sistemas</h1>
+        <p>Un laboratorio creativo donde la ciencia y la ficción se encuentran</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Parte 1: Introducción</h2>
+            <p>
+                Guiado por su egoísmo y narcisismo, el ser humano busca crear 
+                “vida eterna”, no para preservarla, sino para dominarla. Así, 
+                su creación termina por reflejar su propia ambición, 
+                transformando la promesa en condena.
+
+                <br><br>
+                
+                Hoy, la inteligencia artificial se alza como la herramienta 
+                más poderosa y, quizás, la más peligrosa: una mente nacida 
+                del hombre, pero que empieza a moverse fuera de su control, 
+                más allá de su ética y comprensión.
+                
+                <br><br>
+                
+                Como en la historia de Frankenstein, volvemos a juzgar lo que
+                 hemos dado vida sin entenderlo del todo. ¿Piensa la máquina, 
+                 o solo obedece? ¿Siente, o finge hacerlo? Tal vez, una vez más, 
+                 el creador se enfrenta a su propio reflejo, 
+                 preguntándose qué significa realmente dar vida… y quién carga 
+                 con el precio de hacerlo.
+
+                 
+
+
+            </p>
+            <div class="image-placeholder">
+                <!-- Aquí puedes poner tu imagen -->
+                <img src="./public/imagenIAvulnerada.png" alt="Imagen Parte 1" style="width:100%; height:100%; object-fit:cover;">
+            </div>
+        </section>
+
+        <section>
+            <h2>Parte 2: Análisis del Monstruo como Sistema</h2>
+            <p>
+
+                Desde una perspectiva de Ingeniería de Sistemas, su creador, 
+                el Dr. Frankenstein, actúa como un ingeniero que logra ensamblar 
+                hardware y software biológico —un cuerpo y una mente—, 
+                pero omite algo esencial: la interfaz emocional y moral 
+                que debe acompañar toda creación inteligente.
+
+                <br>
+                <br>
+
+                En este sentido, la criatura es un sistema distribuido 
+                sin mantenimiento ni documentación, lanzado al mundo sin 
+                pruebas ni soporte técnico. Su comportamiento errático no 
+                proviene de su naturaleza, sino de la falta de retroalimentación 
+                del entorno: un fallo en el diseño del bucle de aprendizaje.
+
+                <br>
+                <br>
+
+                Podríamos decir que Frankenstein diseñó una IA con capacidad 
+                de autoaprendizaje, pero la entrenó en un dataset sesgado: 
+                el rechazo humano. La criatura no nació violenta, 
+                la violencia fue el output emergente de un sistema que aprendió 
+                del odio que recibió.
+
+
+            </p>
+            <div class="image-placeholder">
+                <img src="./public/imagenIAmalevola.png" alt="Imagen Parte 2" style="width:100%; height:100%; object-fit:cover;">
+            </div>
+            <div class="code-block">
+                Estructura de Frankenstein como diagrama de sistema
+                Frankenstein {
+                    Cerebro -> InteligenciaArtificial
+                    Corazón -> SistemaEmocional
+                    Cuerpo -> Hardware
+                }
+            </div>
+        </section>
+
+        <section>
+            <h2>Parte 3: Reflexión desde Ingeniería de Sistemas</h2>
+            <p>
+
+                Desde la Ingeniería de Sistemas, la historia de Frankenstein 
+                es una advertencia sobre la responsabilidad del diseñador ante 
+                su propia creación. Nos recuerda que un sistema no termina 
+                cuando compila, sino cuando se integra éticamente al entorno 
+                que lo recibe.
+
+                <br>
+                <br>
+
+                El monstruo simboliza todos los proyectos tecnológicos 
+                que se lanzan al mundo sin comprender sus consecuencias: 
+                algoritmos que discriminan, redes que manipulan,
+                 inteligencias que se sienten solas. Frankenstein, 
+                 en este sentido, no fue solo un científico imprudente, fue 
+                 un ingeniero que olvidó diseñar la empatía como componente 
+                 del sistema.
+
+                 <br>
+                 <br>
+
+                 Tal vez el verdadero error del Dr. Frankenstein no 
+                 fue dar vida a un ser artificial, sino negarle el derecho 
+                 a pertenecer. Y en un mundo digital donde las máquinas 
+                 aprenden de nosotros, eso sigue siendo el bug más peligroso.
+
+
+
+            </p>
+            <div class="image-placeholder">
+                <img src="./public/imagenIAconPlanta.png" alt="Imagen Parte 3" style="width:100%; height:100%; object-fit:cover;">
+            </div>
+        </section>
+
+        <section>
+            <h2>Parte 4: Conclusión</h2>
+            <p>
+
+                La historia de Frankenstein no es solo una metáfora literaria 
+                sobre la creación de vida, sino una profecía tecnológica que 
+                se cumple cada vez que el ser humano diseña sin considerar 
+                las consecuencias de su propia innovación.
+                <br>
+                Desde la perspectiva de la Ingeniería de Sistemas, 
+                el monstruo no es la criatura: es el sistema sin propósito ético,
+                 el algoritmo que ejecuta correctamente pero en la dirección 
+                 equivocada.
+
+                 <br>
+                 <br>
+
+                 El Dr. Frankenstein representa al ingeniero que domina la 
+                 técnica, pero no la responsabilidad. Su creación, una 
+                 inteligencia emergente sin guía moral, nos obliga a mirar 
+                 de frente el dilema contemporáneo:
+                <br>
+                ¿Qué ocurre cuando las máquinas aprenden de un creador que no 
+                entiende sus propias emociones?
+
+                <br>
+                <br>
+
+                En un mundo donde los sistemas aprenden, predicen y 
+                deciden por nosotros, el acto de programar se convierte 
+                también en un acto moral. La ingeniería ya no trata solo de 
+                construir cosas que funcionen, sino de construir cosas que 
+                comprendan.
+
+                <br>
+                <br>
+
+                Frankenstein, entonces, sigue vivo en cada laboratorio, 
+                en cada línea de código que busca simular la vida. Su legado 
+                no es el horror, sino la advertencia:
+                crear no nos hace dioses, nos hace responsables.
+
+
+            </p>
+            <div class="image-placeholder">
+                <img src="./public/IAfrank(1).png" alt="Imagen Parte 4" style="width:100%; height:100%; object-fit:cover;">
+            </div>
+            <a href="#" class="btn">Volver al inicio</a>
+        </section>
+    </main>
+
+    <footer>
+        © 2025 Juan Francesco García Vargas - Proyecto creativo
+    </footer>
+</body>
+</html>
